@@ -6,11 +6,11 @@ Kensaurus is my one-person company in Japan. I build and run apps with AI agents
 
 ## Three free, open-source tools
 
-### <img src="https://raw.githubusercontent.com/kensaurus/mushi-mushi/master/docs/mascot/field-kenji-icon.png" width="28" height="28" align="absmiddle" alt=""> [Mushi Mushi](https://github.com/kensaurus/mushi-mushi)
+### <img src="https://kensaur.us/mushi-mushi/docs/apple-touch-icon.png" width="28" height="28" align="absmiddle" alt=""> [Mushi Mushi](https://github.com/kensaurus/mushi-mushi)
 
 The bug button for apps built with AI. A user taps it; you get the cause in plain English and a fix prompt in your editor. `npx mushi-mushi`
 
-### <img src="https://raw.githubusercontent.com/kensaurus/skills/main/assets/logo.png" width="28" height="28" align="absmiddle" alt=""> [kenji skills](https://github.com/kensaurus/skills)
+### <img src="https://kensaurus.github.io/skills/logo.png" width="28" height="28" align="absmiddle" alt=""> [kenji skills](https://github.com/kensaurus/skills)
 
 Written procedures for AI coding agents. You say the job, and your agent follows the steps. `npx @kensaurus/skills --auto`
 
