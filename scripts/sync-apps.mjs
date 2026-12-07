@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * Rewrite the app list in README.md (between the APPS markers) from
+ * Rewrite the app list in README.md (between the APPS markers), and the icons
+ * of the three tool headings, from
  * https://kensaur.us/apps.json, the one source for app names, taglines and
  * store links. Never edit that block by hand.
  *
@@ -46,7 +47,15 @@ const rows = apps
 const block = ["<!-- APPS:START (scripts/sync-apps.mjs writes this from kensaur.us/apps.json) -->", "| App | Built with | Get it |", "|:--|:--|:--|", ...rows, "<!-- APPS:END -->"].join("\n");
 
 const readme = readFileSync("README.md", "utf8").replace(/\r\n/g, "\n");
-const next = readme.replace(/<!-- APPS:START[\s\S]*?<!-- APPS:END -->/, block);
+let next = readme.replace(/<!-- APPS:START[\s\S]*?<!-- APPS:END -->/, block);
+// The three tool headings take their icon from apps.json too: "### <img src=…> [Name](repo)".
+for (const a of apps.filter((x) => TOOLS.has(x.id))) {
+  const lines = next.split("\n");
+  const i = lines.findIndex((l) => l.startsWith("### <img src=\"") && l.includes(`](${a.repo})`));
+  if (i === -1) throw new Error(`README.md has no heading for ${a.id}`);
+  lines[i] = lines[i].replace(/^### <img src="[^"]*"/, `### <img src="${a.icon}"`);
+  next = lines.join("\n");
+}
 if (!/<!-- APPS:START/.test(readme)) throw new Error("README.md has no APPS markers");
 if (process.argv.includes("--check")) {
   if (next !== readme) { console.error("✗ README app list is out of date. Run: node scripts/sync-apps.mjs"); process.exit(1); }
