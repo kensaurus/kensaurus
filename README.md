@@ -2,9 +2,9 @@
 
 # Kenji Sakuramoto · Kensaurus LLC
 
-I build and run apps alone, with AI agents, from Japan. I'm a product manager (PMP, CISSP) and work in Japanese, English and Mandarin.
+Kensaurus is my one-person company in Japan. I build and run apps with AI agents, and I build them for clients too: see [Work with me](#work-with-me). I'm a product manager (PMP, CISSP) and work in Japanese, English and Mandarin.
 
-## Three free tools
+## Three free, open-source tools
 
 ### <img src="https://raw.githubusercontent.com/kensaurus/mushi-mushi/master/docs/mascot/field-kenji-icon.png" width="28" height="28" align="absmiddle" alt=""> [Mushi Mushi](https://github.com/kensaurus/mushi-mushi)
 
@@ -16,7 +16,7 @@ Written procedures for AI coding agents. You say the job, and your agent follows
 
 ### <img src="https://raw.githubusercontent.com/kensaurus/lazycow-studio/main/server/brand/icon-192.png" width="28" height="28" align="absmiddle" alt=""> [Lazycow Studio](https://github.com/kensaurus/lazycow-studio)
 
-Turns the phone videos you never edited into short posts, on your own computer. You press Approve. [Download it](https://github.com/kensaurus/lazycow-studio/releases)
+Turns the phone videos you never edited into short posts, on your own computer. Nothing is posted until you press Approve. [Download it](https://github.com/kensaurus/lazycow-studio/releases)
 
 ## Live apps
 
@@ -32,7 +32,7 @@ Turns the phone videos you never edited into short posts, on your own computer. 
 
 Everything else: [kensaur.us](https://kensaur.us/)
 
-## Work with us
+## Work with me
 
 - **Booking sites, payments and admin screens**
 - **AI chat** for your website, LINE and front door
