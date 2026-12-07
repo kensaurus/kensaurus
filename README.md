@@ -1,41 +1,62 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/kensaurus-lockup-white.svg">
-  <img src="assets/kensaurus-lockup.svg" alt="Kensaurus" width="320">
-</picture>
+<img src="assets/banner.png" width="100%" alt="Kensaurus. Apps and free tools, built and run by one person. Three open-source tools. Hire me: kensaur.us/work. Office Kenji, the pixel-art mascot, presents the text.">
 
 # Kenji Sakuramoto · Kensaurus LLC
 
-**I build and ship products end to end, alone, with AI agents:** mobile apps, AI features, SaaS back offices, IoT dashboards and the tooling behind them. I'm a PMP- and CISSP-certified product manager based in Japan, working in Japanese, English and Mandarin.
+Kensaurus is my one-person company in Japan. I build and run apps with AI agents, and I build them for clients too: see [Work with me](#work-with-me). I'm a product manager (PMP, CISSP) and work in Japanese, English and Mandarin.
 
-**Work with Kensaurus →** AI MVPs · mobile apps (iOS/Android) · code and security reviews · product management (JA/EN)
-[kensaur.us/work](https://kensaur.us/work/) · [English](https://kensaur.us/work/en/) · [Upwork](https://www.upwork.com/freelancers/~01959a749d58324ba3) · kensaurus@gmail.com
+## Three free, open-source tools
 
----
+### <img src="https://raw.githubusercontent.com/kensaurus/mushi-mushi/master/docs/mascot/field-kenji-icon.png" width="28" height="28" align="absmiddle" alt=""> [Mushi Mushi](https://github.com/kensaurus/mushi-mushi)
 
-## Shipped and running
+The bug button for apps built with AI. A user taps it; you get the cause in plain English and a fix prompt in your editor. `npx mushi-mushi`
 
-| Product | What it proves | Stack | Links |
-| --- | --- | --- | --- |
-| **Tsumagoi Work&Camp** | A real business run by one person: bookings, payments, admin, AI chat (web, LINE, kiosk voice), camera and sensor monitoring | React 19, TypeScript, Vite, Tailwind, Supabase (Tokyo), AWS S3/CloudFront, GitHub Actions, Playwright, semgrep | [Site](https://tsumagoi.kensaur.us) · [Case study](https://kensaur.us/work/en/) |
-| **glot.it — Learn Thai** | 161 structured lessons, an AI tutor, speech feedback and spaced repetition, on web, iOS and Android | Next.js, React PWA, Capacitor | [iOS](https://apps.apple.com/app/id6761582648) · [Android](https://play.google.com/store/apps/details?id=com.glotit.app) |
-| **yen-yen** | A shared household money book with no bank login and offline-first sync; business expenses flow on to Solo Boss as reimbursement claims | React Native (Expo), Next.js, TypeScript, PowerSync, Supabase | [iOS](https://apps.apple.com/app/id6764548441) · [Android](https://play.google.com/store/apps/details?id=app.yenyen) |
-| **help her take photo** | An event disposable camera: every guest at a wedding or party shoots a hidden roll that develops into one shared album at a set time. Plus Shoot together, the live two-phone pose camera | React Native (Expo), TypeScript, Supabase, WebRTC | [iOS](https://apps.apple.com/app/id6762513666) · [Android](https://play.google.com/store/apps/details?id=com.kensaurus.helphertakephoto) |
-| **lets-talk** | Work out what to say to a hard message: suggested replies, a score for yours, and rehearsal with an AI | React, Vite, TypeScript; OpenAI with Claude as backup | [iOS](https://apps.apple.com/app/id6799392790) · [Android](https://play.google.com/store/apps/details?id=us.kensaur.howtotalktogirls) |
-| **the wanting mind** | A 36-chapter book with a 3D knowledge graph, 22 simulations and AI narration | React 19, Vite, Capacitor, Supabase | [iOS](https://apps.apple.com/app/id6761361305) · [Android](https://play.google.com/store/apps/details?id=us.kensaur.thewantingmind) |
-| **Solo Boss** | Bookkeeping and filing-preparation software for one-person companies in Japan, with AI-suggested journal entries and e-Tax/eLTax integrations | React 19, Vite, Tailwind PWA + Capacitor; Express 5, Prisma, Supabase (PostgreSQL); OpenAI, Claude, Gemini | [solo-boss.kensaur.us](https://solo-boss.kensaur.us/) |
+### <img src="https://raw.githubusercontent.com/kensaurus/skills/main/assets/logo.png" width="28" height="28" align="absmiddle" alt=""> [kenji skills](https://github.com/kensaurus/skills)
 
-## Open source
+Written procedures for AI coding agents. You say the job, and your agent follows the steps. `npx @kensaurus/skills --auto`
 
-| Repo | What it is |
-| --- | --- |
-| [**mushi-mushi**](https://github.com/kensaurus/mushi-mushi) | AI reads your app's bug reports and UX friction, diagnoses them, and hands fix instructions to your editor. TypeScript, npm SDK, MCP. Open core: MIT SDKs, AGPL-3.0 server, commercial licence available |
-| [**skills**](https://github.com/kensaurus/skills) | Agent skills and slash commands for Claude Code, Cursor, Codex and Gemini CLI, tuned for React/Next.js/Supabase. It's how I ship production apps alone |
-| [**lazycow-studio**](https://github.com/kensaurus/lazycow-studio) | A local tool that turns raw footage into reels and trip films, with MCP, API and npm access |
+### <img src="https://raw.githubusercontent.com/kensaurus/lazycow-studio/main/server/brand/icon-192.png" width="28" height="28" align="absmiddle" alt=""> [Lazycow Studio](https://github.com/kensaurus/lazycow-studio)
 
-## How I work
+Turns the phone videos you never edited into short posts, on your own computer. Nothing is posted until you press Approve. [Download it](https://github.com/kensaurus/lazycow-studio/releases)
+
+## Live apps
+
+Each one is designed, built, shipped and run by me.
+
+<!-- APPS:START (scripts/sync-apps.mjs writes this from kensaur.us/apps.json) -->
+| App | Built with | Get it |
+|:--|:--|:--|
+| **Tsumagoi Work&Camp**<br>A 24-hour mountain lounge, run by us | React 19, TypeScript, Vite, Supabase (Tokyo), AWS S3 and CloudFront, Playwright | [Web](https://tsumagoi.kensaur.us/?utm_source=github&utm_medium=profile) |
+| **Solo Boss**<br>Bookkeeping through to tax filing, for one-person companies | React 19, Vite, Capacitor; Express 5, Prisma, Supabase; OpenAI, Claude, Gemini | [Web](https://solo-boss.kensaur.us/?utm_source=github&utm_medium=profile) |
+| **Ranch Plan**<br>The business plan behind Tsumagoi Work&Camp | React 19, Vite, three.js, Supabase | [Web](https://kensaur.us/tsumagoi-plan/?utm_source=github&utm_medium=profile) |
+| **Project Ledger**<br>A daily work log for a team’s projects | React 19, Vite, Supabase | [Web](https://kensaur.us/daily-reports/?utm_source=github&utm_medium=profile) |
+| **Skin Analysis**<br>Skin scores and care tips from one selfie | Next.js, React 19, Supabase | [Web](https://kensaur.us/skin-analysis/?utm_source=github&utm_medium=profile) |
+| **ProjectFlow**<br>Projects, estimates, invoices and delivery in one place | React 19, Vite, Supabase | [Web](https://kensaur.us/project-flow/?utm_source=github&utm_medium=profile) |
+| **glot.it**<br>A Thai learning app with an AI tutor | Next.js, React PWA, Capacitor, Supabase | [Web](https://kensaur.us/glot-it/?utm_source=github&utm_medium=profile) · [iOS](https://apps.apple.com/us/app/glot-it/id6761582648) · [Android](https://play.google.com/store/apps/details?id=com.glotit.app) |
+| **Cheezu**<br>Every guest gets a disposable camera | React Native (Expo), Supabase, WebRTC | [Web](https://kensaur.us/cheezu/?utm_source=github&utm_medium=profile) · [iOS](https://apps.apple.com/app/help-her-take-photo/id6762513666) · [Android](https://play.google.com/store/apps/details?id=com.kensaurus.helphertakephoto) |
+| **yen-yen**<br>A shared household money book, no bank login | React Native (Expo), Next.js, PowerSync, Supabase | [Web](https://kensaur.us/yen-yen/?utm_source=github&utm_medium=profile) · [iOS](https://apps.apple.com/app/id6764548441) · [Android](https://play.google.com/store/apps/details?id=app.yenyen) |
+| **the wanting mind**<br>A book about why we want, free to read online | React 19, Vite, Capacitor, Supabase | [Web](https://kensaur.us/the-wanting-mind/?utm_source=github&utm_medium=profile) · [iOS](https://apps.apple.com/us/app/the-wanting-mind/id6761361305) · [Android](https://play.google.com/store/apps/details?id=us.kensaur.thewantingmind) |
+| **lets-talk**<br>Score a tense text before you send | React 19, Vite, Capacitor, Supabase; OpenAI with Claude as backup | [Web](https://talk.kensaur.us/?utm_source=github&utm_medium=profile) · [iOS](https://apps.apple.com/app/id6799392790) · [Android](https://play.google.com/store/apps/details?id=us.kensaur.howtotalktogirls) |
+| **Hear, Hear** (prototype)<br>Live transcription in your browser, no account | Next.js, React 19, Supabase | [Web](https://kensaur.us/hear-hear/?utm_source=github&utm_medium=profile) |
+<!-- APPS:END -->
+
+Everything else: [kensaur.us](https://kensaur.us/?utm_source=github&utm_medium=profile)
+
+## Work with me
+
+- **AI MVPs**: from an idea to something real users can try.
+- **Mobile apps** for iOS and Android.
+- **Booking sites, payments and admin screens.**
+- **AI chat** for your website, LINE and front door.
+- **Camera and sensor dashboards.**
+- **Old PHP systems** brought up to date without switching them off.
+- **Code and security reviews**, and **product management** in Japanese and English.
+
+How I work:
 
 - **Ship the smallest real thing first,** then measure it.
-- **Security from day one:** row-level security, CI security scans, dependency and licence checks.
+- **Security from day one:** row-level security, security scans in CI, dependency and licence checks.
 - **Bilingual delivery:** Japanese stakeholders and English-speaking developers on the same page.
+
+[See the work and the case study](https://kensaur.us/work/en/?utm_source=github&utm_medium=profile) · [日本語](https://kensaur.us/work/?utm_source=github&utm_medium=profile) · [Upwork](https://www.upwork.com/freelancers/~01959a749d58324ba3) · kensaurus@gmail.com
 
 <sub>Kensaurus LLC (ｋｅｎｓａｕｒｕｓ合同会社), Shibuya, Tokyo · IPA SECURITY ACTION ★★ (二つ星)</sub>
