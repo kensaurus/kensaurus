@@ -2,7 +2,14 @@
 
 # Kenji Sakuramoto · Kensaurus LLC
 
-Kensaurus is my one-person company in Japan. I build and run apps with AI agents, and I build them for clients too: see [Work with me](#work-with-me). I'm a product manager (PMP, CISSP) and work in Japanese, English and Mandarin.
+Kensaurus is my one-person company in Japan. I build and run apps with AI agents, for myself and for clients.
+
+## TL;DR
+
+- **Free tools:** [Mushi Mushi](https://github.com/kensaurus/mushi-mushi) (a bug button), [kenji skills](https://github.com/kensaurus/skills) (steps for AI coding agents) and [Lazycow Studio](https://github.com/kensaurus/lazycow-studio) (short videos). All three are open source.
+- **Apps you can open now:** [the list below](#live-apps) has a link for each one, on the web, iOS or Android.
+- **Hire me:** I build apps, booking sites and AI chat. [What I do](#work-with-me), or write to kensaurus@gmail.com.
+- **About me:** product manager (PMP, CISSP). I work in Japanese, English and Mandarin.
 
 ## Three free, open-source tools
 
